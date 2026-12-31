@@ -24,6 +24,8 @@ what-if, one-page bank plan, daily sales and spending, and customer message draf
 ## Run it
 Python 3.11+ and Node 20+.
 
+Add your Gemini key (required) and Sarvam key (optional). Do not put quotes around the values.
+
 ```bash
 cd frontend
 npm install
@@ -31,11 +33,22 @@ npm run build
 
 cd ../backend
 pip install -r requirements.txt
-cp .env.example .env        # Windows: copy .env.example .env  (then add keys)
-python check_keys.py
+python check_keys.py 
 uvicorn app.main:app --env-file .env
 ```
 Open http://localhost:8000.
+
+## Run with Docker (alternative)
+From the project's root folder (the one with `Dockerfile`), run:
+
+```bash
+docker build -t Startup-Validator .
+docker run -p 8000:8000 --env-file backend/.env Startup-Validator
+```
+
+Open http://localhost:8000
+
+Data saved inside the container is lost when the container is removed.
 
 | Setting | Meaning |
 |---|---|
@@ -60,8 +73,4 @@ python -m pytest
 - Typed town names go to OpenStreetMap for the competitor search. Voice goes to Sarvam, or to the browser's speech service.
 - Estimates are labelled. This is not loan approval or professional advice.
 
-## Limits
-- No login: a random device ID identifies the user.
-- OpenStreetMap misses many small sellers.
-- Scheme and tax rules are fixed in code with the date checked; they change.
-- No inventory tracking or online storefront yet.
+

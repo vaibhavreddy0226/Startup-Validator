@@ -1,0 +1,13 @@
+{
+  "checked_on": "2026-12-27",
+  "schemes": {
+    "udyam": {"name": "Udyam Registration (MSME)", "url": "https://udyamregistration.gov.in", "source_type": "official"},
+    "mudra": {"name": "PM MUDRA Yojana", "url": "https://www.mudra.org.in", "source_type": "official"},
+    "standup": {"name": "Stand-Up India", "url": "https://www.ibef.org/news/cabinet-approves-continuation-of-stand-up-india-scheme", "source_type": "secondary"},
+    "svanidhi": {"name": "PM SVANidhi", "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2225510", "source_type": "official"},
+    "vishwakarma": {"name": "PM Vishwakarma", "url": "https://myscheme.gov.in/schemes/pmv", "source_type": "official"},
+    "pmegp": {"name": "PMEGP", "url": "https://subsidysetu.com/blog/pmegp-2026-status-eligibility-documents", "source_type": "secondary"},
+    "fssai": {"name": "FSSAI Food Registration", "url": "https://fssai.gov.in/upload/uploadfiles/files/Press%20Release_FSSAI%20Reforms_130326.pdf", "source_type": "official"},
+    "gst": {"name": "GST Registration", "url": "https://www.gst.gov.in", "source_type": "official"}
+  }
+}

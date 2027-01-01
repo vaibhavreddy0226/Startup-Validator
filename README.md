@@ -33,6 +33,7 @@ npm run build
 
 cd ../backend
 pip install -r requirements.txt
+cp .env.example .env        # Windows: copy .env.example .env  (then add keys)
 python check_keys.py 
 uvicorn app.main:app --env-file .env
 ```
@@ -42,6 +43,7 @@ Open http://localhost:8000.
 From the project's root folder (the one with `Dockerfile`), run:
 
 ```bash
+cp .env.example backend/.env        # Windows: copy .env.example .env  (then add keys)
 docker build -t Startup-Validator .
 docker run -p 8000:8000 --env-file backend/.env Startup-Validator
 ```
